@@ -44,7 +44,7 @@ To fill the app with 15 made-up applications:
 php artisan migrate:fresh --seed
 ```
 
-> ⚠️ `migrate:fresh` deletes everything in the database first. Only run it on a fresh install.
+>  `migrate:fresh` deletes everything in the database first. Only run it on a fresh install.
 
 ### Using MySQL instead of SQLite
 
